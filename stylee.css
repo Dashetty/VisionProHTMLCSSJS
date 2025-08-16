@@ -1,0 +1,108 @@
+body {
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font: weight 200px;
+   font-style: normal;
+    margin: 0;
+    padding: 0;
+    background-color: #0e0c0c; /* Light gray background color */
+    color:RGB(38, 25, 17); /* Dark text color */
+  }
+  
+  header {
+    background-color: #366904; /* Dark header background color */
+    padding: 20px;
+    text-size-adjust: 200px;
+    color: #fff; /* Light text color */
+    text-align: center;
+    font-family: "Fjalla One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  header h1 {
+    font-size: 200px; /* Adjust the size as needed */
+    margin: 0; /* Remove default margin for h1 */
+  }
+  
+  main {
+    padding: 20px;
+  }
+  
+  article {
+    margin-bottom: 20px;
+    background-color:RGB(249, 246, 239); /* Black article background color */
+    padding: 20px;
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Subtle box shadow for depth */
+  }
+  
+  article:last-child {
+    margin-bottom: 0;
+  }
+  
+  h2 {
+    margin-bottom: 15px;
+    color:#804a18; /* Dark heading color */
+  }
+  
+  p {
+    line-height: 1.6; /* Improved readability with increased line height */
+  }
+  
+  footer {
+    width: 100%;
+    padding: 20px;
+    background-color: #366904; /* Dark footer background color */
+    color: #fff; /* Light text color */
+    text-align: justify;
+    font-family: "Fjalla One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  f1{
+    font-size: medium;
+    color:#fff;
+    
+  }
+  p2{
+    color:#000000;
+    line-height:1.6;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font: weight 200px;
+   font-style: normal;
+  }
+  
+  nav ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  nav li {
+    margin-bottom: 15px;
+  }
+  
+  nav a {
+    text-decoration: none;
+    color: #333; /* Dark link color */
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  
+  nav a:hover {
+    color: #000000; /* Slightly darker color on hover */
+  }
+  
+  img {
+    max-width: 100%;
+    height: auto; /* Responsive images */
+    align-items: center;
+  }
+
+  .dark-mode {
+  background-color: #121212;
+  color: #f5f5f5;
+}
+
+  
